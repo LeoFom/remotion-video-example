@@ -85,19 +85,12 @@ export const RuleTwoV4: React.FC = () => {
 export const RuleThreeV4: React.FC = () => {
   const f=useCurrentFrame(); const {fps}=useVideoConfig(); const t=f/fps;
   const selection=t>=2.23;
-  const we=wordStart(5,'throw')-cuts.rule3;
-  const forty=wordStart(5,'forty')-cuts.rule3;
-  const of=wordStart(5,'of')-cuts.rule3;
   return <AbsoluteFill><Plain/><RuleBadge number={3}/>
     {!selection && <>
-      <div style={{position:'absolute',left:305,top:298,width:700}}><Title style={{fontSize:62}}>NEVER TAKE<br/>THE <span style={{color:green}}>FIRST TAKE</span></Title></div>
       {t>=0.55 && <div style={{position:'absolute',left:80,top:625,width:920,height:585}}><Panel style={{width:'100%',height:'100%'}}><Img src={staticFile('assets/v4_reject_closeup.png')} style={{width:'100%',height:'100%',objectFit:'cover',transform:`scale(${1+0.035*pos(f,fps,0.55,1.68)})`}}/></Panel><div style={{position:'absolute',left:24,top:23,fontFamily:theme.fonts.body,fontSize:24,color:light,background:'#000b',padding:'8px 12px'}}>SOURCE FOOTAGE · REJECTED TAKE</div></div>}
     </>}
     {selection && <>
       <div style={{position:'absolute',left:84,top:300,width:912,height:465,overflow:'hidden',borderRadius:20,border:`2px solid ${light}44`}}><Img src={staticFile('assets/reject_thumbs.png')} style={{width:'100%',height:'100%',objectFit:'cover'}}/></div>
-      <At at={we} style={{position:'absolute',left:82,top:830}}><Title style={{fontSize:76}}>WE THROW AWAY</Title></At>
-      <At at={forty} style={{position:'absolute',left:82,top:940}}><Title style={{fontSize:140,color:green}}>UP TO 40%</Title></At>
-      <At at={of} style={{position:'absolute',left:82,top:1120,width:925}}><Title style={{fontSize:68}}>OF WHAT WE GENERATE</Title></At>
     </>}
   </AbsoluteFill>;
 };
@@ -116,9 +109,7 @@ export const SchoolV4: React.FC = () => {
   const f=useCurrentFrame(); const {fps}=useVideoConfig(); const t=f/fps;
   const lesson=t>=1.42;
   return <AbsoluteFill><Plain/>
-    {!lesson && <><div style={{position:'absolute',inset:0}}><Clip file="speaker_lume.mp4"/></div><div style={{position:'absolute',inset:0,background:'linear-gradient(180deg,#000b,transparent 55%,#0008)'}}/>
-      <div style={{position:'absolute',left:82,top:270,width:930}}><Title style={{fontSize:83}}>WE ARE<br/><span style={{color:green}}>LUME</span> STUDIO</Title></div>
-    </>}
+    {!lesson && <><div style={{position:'absolute',inset:0}}><Clip file="speaker_lume.mp4"/></div><div style={{position:'absolute',inset:0,background:'linear-gradient(180deg,#000b,transparent 55%,#0008)'}}/></>}
     {lesson && <>
       <div style={{position:'absolute',left:80,top:245}}><Title style={{fontSize:82}}>SCHOOL BY <span style={{color:green}}>LUME</span></Title></div>
       <div style={{position:'absolute',left:73,top:465,width:934,height:680}}><Panel style={{width:'100%',height:'100%'}}><Sequence from={toFrames(fps,1.42)}><Clip file="classroom_source.mp4" start={5} objectFit="cover"/></Sequence></Panel></div>
@@ -128,12 +119,11 @@ export const SchoolV4: React.FC = () => {
 };
 
 export const CreatorsV4: React.FC = () => {
-  const f=useCurrentFrame(); const {fps}=useVideoConfig(); const t=f/fps;
+  const f=useCurrentFrame(); const {fps}=useVideoConfig();
   const fake=wordStart(8,'fake')-cuts.creators; const gurus=wordStart(8,'gurus')-cuts.creators;
   const z=1+0.12*pos(f,fps,fake,0.17)+0.14*pos(f,fps,gurus,0.17);
   return <AbsoluteFill style={{overflow:'hidden'}}><div style={{width:'100%',height:'100%',transform:`scale(${z})`,transformOrigin:'50% 43%'}}><Clip file="speaker_creators.mp4"/></div>
     <div style={{position:'absolute',inset:0,background:'linear-gradient(180deg,#0008,transparent 55%,#0009)'}}/>
-    <div style={{position:'absolute',left:80,top:285,width:920}}><Title style={{fontSize:91}}>{t<fake?'REAL CREATORS':'NO '+(t>=fake?'FAKE ':'')+(t>=gurus?'GURUS':'')}</Title></div>
   </AbsoluteFill>;
 };
 
@@ -144,8 +134,7 @@ export const CallToActionV4: React.FC = () => {
   return <AbsoluteFill><Plain/>
     <div style={{position:'absolute',left:75,top:280,width:930,textAlign:'center',fontFamily:theme.fonts.body,fontWeight:900,fontSize:42,letterSpacing:5,color:light}}>SCHOOL BY <span style={{color:green}}>LUME</span></div>
     <div style={{position:'absolute',left:78,top:485,width:924,textAlign:'center',transform:`translateY(${-shrink*110}px) scale(${1-shrink*0.28})`}}><Title style={{fontSize:270,color:green}}>$39</Title><Title style={{fontSize:86}}>/ MONTH</Title></div>
-    {t>=link && <><At at={link} style={{position:'absolute',left:85,top:850,width:910,textAlign:'center'}}><Title style={{fontSize:92}}>THE LINK, IT’S</Title></At>
-      <At at={below} style={{position:'absolute',left:85,top:965,width:910,textAlign:'center'}}><Title style={{fontSize:105,color:green}}>RIGHT BELOW</Title></At>
+    {t>=link && <>
       <At at={below} style={{position:'absolute',left:460,top:1370}}><svg width="160" height="220" viewBox="0 0 160 220"><path d="M80 15v160M28 130l52 52 52-52" fill="none" stroke={green} strokeWidth="15" strokeLinecap="round" strokeLinejoin="round"/></svg></At>
     </>}
     <At at={3.0} style={{position:'absolute',left:146,top:1230,width:788,textAlign:'center'}}><Title style={{fontSize:61}}>JOIN SCHOOL BY LUME</Title></At>

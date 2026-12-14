@@ -1,7 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useVideoConfig} from 'remotion';
 import {BgMesh, Grade, GrainAndVignette} from './components/Motion';
-import {ReadingCaptionsV4} from './components/ReadingCaptionsV4';
+import {KineticCaptions} from './components/KineticCaptions';
+import {kineticCaptionGroups} from './components/kineticCaptionData';
 import {CallToActionV4, CreatorsV4, HookV4, PayoffV4, RuleOneV4, RuleThreeV4, RuleTwoV4, SchoolV4} from './scenes/ScenesV4';
 import {cuts, wordStart} from './timing';
 import {theme, toFrames} from './theme';
@@ -30,7 +31,7 @@ export const SchoolByLume: React.FC = () => {
           <Component />
         </Sequence>
       ))}
-      <ReadingCaptionsV4 />
+      <KineticCaptions groups={kineticCaptionGroups} />
       <Grade />
       <GrainAndVignette />
       <Audio src={staticFile('assets/echobeats_16.wav')} volume={(frame) => interpolate(frame, [toFrames(fps, cuts.voiceEnd), toFrames(fps, 39.3)], [0.0195, 0.042], {easing: theme.ease.out, extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
