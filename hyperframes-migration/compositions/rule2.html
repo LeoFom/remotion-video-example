@@ -1,0 +1,39 @@
+
+<template id="rule2-template">
+  <style>
+  @font-face {font-family:Bahnschrift;src:local('Bahnschrift');}
+  @font-face {font-family:'Arial Narrow';src:local('Arial Narrow');}
+  * { box-sizing:border-box; }
+  #root { position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#070A08;color:#F7FAF5;font-family:Arial,sans-serif; }
+  .plain { position:absolute;inset:0;background:#070A08; }
+  .title { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-weight:900;letter-spacing:-2px;line-height:.97;color:#F7FAF5; }
+  .panel { overflow:hidden;border-radius:30px;border:2px solid #F7FAF524;background:#111812;box-shadow:0 35px 85px rgba(0,0,0,.52); }
+  .badge { position:absolute;left:86px;top:455px;width:910px;text-align:center;z-index:8;transform-origin:left top; }
+  .badge-number { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-size:390px;font-weight:900;line-height:.84;color:#79FF18; }
+  .badge-label { font-family:Arial,sans-serif;font-size:48px;letter-spacing:7px;font-weight:900;color:#F7FAF5; }
+#root{translate:-5px 0px;}</style>
+  <div id="root" data-composition-id="rule2" data-width="1080" data-height="1920" data-duration="4.866666666667">
+  <div class="plain"></div><div id="rule2-badge" class="badge"><div id="rule2-number" class="badge-number">2</div><div class="badge-label">RULE</div></div>
+  <div id="rule2-title" class="title" style="position:absolute;left:305px;top:290px;width:710px;font-size:64px">START FROM THE<br><span style="color:#79FF18">LAST FRAME</span></div>
+  <div id="rule2-left" style="position:absolute;left:65px;top:610px;width:455px;height:505px">
+    <div class="panel" style="width:100%;height:100%;position:relative">
+      <div id="rule2-first" style="position:absolute;inset:0;overflow:hidden">
+        <video id="rule2-first-video" class="clip" data-start="0.166666666667" data-duration="2.5" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/continuity_example.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+      </div>
+      <img id="rule2-frozen" class="clip" data-start="2.666666666667" data-duration="2.2" data-track-index="2" src="assets/continuity_transfer.png" style="width:100%;height:100%;object-fit:cover">
+    </div>
+    <div style="font-family:Arial,sans-serif;font-size:28px;font-weight:800;color:#F7FAF5;margin-top:17px">SHOT A – LAST FRAME</div>
+  </div>
+  <div id="rule2-right" style="position:absolute;left:560px;top:610px;width:455px;height:505px">
+    <div class="panel" style="width:100%;height:100%;position:relative">
+      <div id="rule2-next" style="height:100%;display:grid;place-items:center;font-family:Arial,sans-serif;font-size:27px;color:#ADB9AC">NEXT SHOT</div>
+      <div id="rule2-second" style="position:absolute;inset:0;overflow:hidden">
+        <video id="rule2-second-video" class="clip" data-start="3.133333333333" data-duration="1.733333333334" data-media-start="1.5" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/continuity_example.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+      </div>
+    </div>
+    <div style="font-family:Arial,sans-serif;font-size:28px;font-weight:800;color:#F7FAF5;margin-top:17px">SHOT B – START FRAME</div>
+  </div>
+  <div id="rule2-transfer" style="position:absolute;left:65px;top:610px;width:455px;height:505px;border:5px solid #79FF18;border-radius:30px;overflow:hidden;z-index:5;box-shadow:0 0 45px #79FF1844"><img id="rule2-transfer-image" class="clip" data-start="2.766666666667" data-duration="0.4" data-track-index="3" src="assets/continuity_transfer.png" style="width:100%;height:100%;object-fit:cover"></div>
+</div>
+  <script>window.Migration.bind('rule2', 4.866666666667);</script>
+</template>

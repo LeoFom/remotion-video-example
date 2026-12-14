@@ -1,0 +1,26 @@
+
+<template id="payoff-template">
+  <style>
+  @font-face {font-family:Bahnschrift;src:local('Bahnschrift');}
+  @font-face {font-family:'Arial Narrow';src:local('Arial Narrow');}
+  * { box-sizing:border-box; }
+  #root { position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#070A08;color:#F7FAF5;font-family:Arial,sans-serif; }
+  .plain { position:absolute;inset:0;background:#070A08; }
+  .title { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-weight:900;letter-spacing:-2px;line-height:.97;color:#F7FAF5; }
+  .panel { overflow:hidden;border-radius:30px;border:2px solid #F7FAF524;background:#111812;box-shadow:0 35px 85px rgba(0,0,0,.52); }
+  .badge { position:absolute;left:86px;top:455px;width:910px;text-align:center;z-index:8;transform-origin:left top; }
+  .badge-number { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-size:390px;font-weight:900;line-height:.84;color:#79FF18; }
+  .badge-label { font-family:Arial,sans-serif;font-size:48px;letter-spacing:7px;font-weight:900;color:#F7FAF5; }
+</style>
+  <div id="root" data-composition-id="payoff" data-width="1080" data-height="1920" data-duration="5.1">
+  <div class="plain"></div>
+  <div class="panel" style="position:absolute;left:70px;top:260px;width:940px;height:425px">
+    <video id="payoff-alien" class="clip" data-start="0" data-duration="5.1" data-media-start="15" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/alien_film.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+  </div>
+  <div class="panel" style="position:absolute;left:70px;top:725px;width:940px;height:425px">
+    <video id="payoff-water" class="clip" data-start="0" data-duration="5.1" data-media-start="3" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/water_film.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+  </div>
+  <div id="payoff-views" class="title" style="position:absolute;left:120px;top:1160px;width:840px;text-align:center;background:#070A08d9;border-radius:16px;padding:10px 0;font-size:112px;color:#79FF18">30M+ <span style="font-size:70px;color:#F7FAF5">VIEWS</span></div>
+</div>
+  <script>window.Migration.bind('payoff', 5.1);</script>
+</template>

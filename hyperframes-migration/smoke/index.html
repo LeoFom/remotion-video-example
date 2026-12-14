@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script src="vendor/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    html, body { width: 320px; height: 180px; overflow: hidden; background: #070a08; }
+    #root { position: relative; width: 320px; height: 180px; }
+    #label { position: absolute; left: 28px; top: 65px; color: #79ff18; font: bold 36px Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="smoke" data-start="0" data-duration="2" data-fps="30" data-width="320" data-height="180">
+    <div id="label" class="clip" data-start="0" data-duration="2" data-track-index="0">Audio test</div>
+    <audio id="test-audio" src="assets/hit.wav" data-start="0" data-duration="0.6" data-track-index="1" data-volume="1"></audio>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines.smoke = gsap.timeline({paused: true});
+  </script>
+</body>
+</html>

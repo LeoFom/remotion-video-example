@@ -1,0 +1,5 @@
+node_modules/
+.hyperframes/
+.transcode-cache/
+reviews/
+renders/smoke.mp4

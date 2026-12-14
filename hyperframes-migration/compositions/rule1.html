@@ -1,0 +1,43 @@
+
+<template id="rule1-template">
+  <style>
+  @font-face {font-family:Bahnschrift;src:local('Bahnschrift');}
+  @font-face {font-family:'Arial Narrow';src:local('Arial Narrow');}
+  * { box-sizing:border-box; }
+  #root { position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#070A08;color:#F7FAF5;font-family:Arial,sans-serif; }
+  .plain { position:absolute;inset:0;background:#070A08; }
+  .title { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-weight:900;letter-spacing:-2px;line-height:.97;color:#F7FAF5; }
+  .panel { overflow:hidden;border-radius:30px;border:2px solid #F7FAF524;background:#111812;box-shadow:0 35px 85px rgba(0,0,0,.52); }
+  .badge { position:absolute;left:86px;top:455px;width:910px;text-align:center;z-index:8;transform-origin:left top; }
+  .badge-number { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-size:390px;font-weight:900;line-height:.84;color:#79FF18; }
+  .badge-label { font-family:Arial,sans-serif;font-size:48px;letter-spacing:7px;font-weight:900;color:#F7FAF5; }
+</style>
+  <div id="root" data-composition-id="rule1" data-width="1080" data-height="1920" data-duration="5.9">
+  <div class="plain"></div><div id="rule1-badge" class="badge"><div id="rule1-number" class="badge-number">1</div><div class="badge-label">RULE</div></div>
+  <div id="rule1-speaker-wrap" style="position:absolute;inset:0;overflow:hidden">
+    <video id="rule1-speaker" class="clip" data-start="0.666666666667" data-duration="1.9" data-media-start="0.666666666667" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/speaker_rule1.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.24),transparent 52%,rgba(0,0,0,.3))"></div>
+  </div>
+  <div id="rule1-cards">
+    
+  <div id="rule1-hero" style="position:absolute;left:85px;top:450px;width:430px;transform-origin:top left">
+    <div style="width:430px;height:230px;overflow:hidden;border:2px solid #F7FAF555;border-radius:18px;background:#111812"><img id="rule1-hero-image" src="assets/v4_hero.png" style="width:100%;height:100%;object-fit:cover;translate:0px 1px"></div>
+    <div style="margin-top:12px;font-family:Bahnschrift,Arial Narrow,sans-serif;font-size:50px;font-weight:900;white-space:nowrap;color:#F7FAF5">EVERY <span style="color:#79FF18">HERO</span></div>
+    <div style="font-family:Arial,sans-serif;font-size:21px;letter-spacing:2px;color:#ADB9AC">FRONT / SIDE / BACK</div>
+  </div>
+    
+  <div id="rule1-location" style="position:absolute;left:325px;top:825px;width:430px;transform-origin:top left">
+    <div style="width:430px;height:230px;overflow:hidden;border:2px solid #F7FAF555;border-radius:18px;background:#111812"><img id="rule1-location-image" src="assets/v4_location.png" style="width:100%;height:100%;object-fit:cover;translate:0px 1px"></div>
+    <div style="margin-top:12px;font-family:Bahnschrift,Arial Narrow,sans-serif;font-size:50px;font-weight:900;white-space:nowrap;color:#F7FAF5">EVERY <span style="color:#79FF18">LOCATION</span></div>
+    <div style="font-family:Arial,sans-serif;font-size:21px;letter-spacing:2px;color:#ADB9AC">SAME PLACE, CLEAR REFERENCE</div>
+  </div>
+    
+  <div id="rule1-object" style="position:absolute;left:565px;top:1200px;width:430px;transform-origin:top left">
+    <div style="width:430px;height:230px;overflow:hidden;border:2px solid #F7FAF555;border-radius:18px;background:#111812"><img id="rule1-object-image" src="assets/v4_object.png" style="width:100%;height:100%;object-fit:cover;translate:0px 1px"></div>
+    <div style="margin-top:12px;font-family:Bahnschrift,Arial Narrow,sans-serif;font-size:50px;font-weight:900;white-space:nowrap;color:#F7FAF5">EVERY <span style="color:#79FF18">OBJECT</span></div>
+    <div style="font-family:Arial,sans-serif;font-size:21px;letter-spacing:2px;color:#ADB9AC">ONE RECOGNIZABLE PROP</div>
+  </div>
+  </div>
+</div>
+  <script>window.Migration.bind('rule1', 5.9);</script>
+</template>

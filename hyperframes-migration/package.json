@@ -1,0 +1,23 @@
+{
+  "name": "hyperframes-migration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/hf.mjs preview",
+    "preview:background": "node scripts/hf.mjs preview --background",
+    "check": "node scripts/hf.mjs check",
+    "render": "node scripts/hf.mjs render -o renders/SchoolByLume_hyperframes.mp4 --fps 30 --workers 2",
+    "snapshot": "node scripts/hf.mjs snapshot",
+    "doctor": "node scripts/hf.mjs doctor --json"
+  },
+  "devDependencies": {
+    "@seankit/ffmpeg": "^9.0.2",
+    "@seankit/ffprobe": "^9.0.2",
+    "hyperframes": "0.10.41",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}

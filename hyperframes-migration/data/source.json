@@ -1,0 +1,2242 @@
+{
+  "sourceCommit": "73dc157",
+  "cuts": {
+    "hook": 0,
+    "rule1": 6.03,
+    "rule2": 11.92,
+    "rule3": 16.79,
+    "payoff": 22.46,
+    "school": 27.57,
+    "creators": 31.8,
+    "cta": 34.78,
+    "voiceEnd": 38.7,
+    "end": 40
+  },
+  "phrases": [
+    {
+      "start": 0,
+      "end": 3.53,
+      "text": "So why does your AI character look different in every shot?"
+    },
+    {
+      "start": 3.59,
+      "end": 6.03,
+      "text": "Well, it's because you're breaking three rules."
+    },
+    {
+      "start": 6.03,
+      "end": 11.92,
+      "text": "Rule one, make a character sheet for every hero, every location, every object."
+    },
+    {
+      "start": 11.92,
+      "end": 16.79,
+      "text": "Rule two, start each new shot from the last frame of the one before."
+    },
+    {
+      "start": 16.79,
+      "end": 19.02,
+      "text": "Rule three, never take the first take."
+    },
+    {
+      "start": 19.02,
+      "end": 22.46,
+      "text": "We throw away up to forty percent of what we generate."
+    },
+    {
+      "start": 22.46,
+      "end": 27.57,
+      "text": "That's how we made two AI films with more than thirty million views."
+    },
+    {
+      "start": 27.57,
+      "end": 31.8,
+      "text": "We are Lume Studio, and we teach all of this in School by Lume."
+    },
+    {
+      "start": 31.8,
+      "end": 34.78,
+      "text": "Real creators, there's no fake gurus."
+    },
+    {
+      "start": 34.78,
+      "end": 37.15,
+      "text": "It's thirty-nine dollars a month."
+    },
+    {
+      "start": 37.15,
+      "end": 38.7,
+      "text": "The link, it's right below."
+    }
+  ],
+  "captionWords": [
+    {
+      "text": "So",
+      "start": 0,
+      "end": 0.21778295310382098,
+      "phrase": 0
+    },
+    {
+      "text": "why",
+      "start": 0.21778295310382098,
+      "end": 0.46060739697149,
+      "phrase": 0
+    },
+    {
+      "text": "does",
+      "start": 0.46060739697149,
+      "end": 0.7601769562437625,
+      "phrase": 0
+    },
+    {
+      "text": "your",
+      "start": 0.7601769562437625,
+      "end": 1.0597465155160348,
+      "phrase": 0
+    },
+    {
+      "text": "AI",
+      "start": 1.0597465155160348,
+      "end": 1.277529468619856,
+      "phrase": 0
+    },
+    {
+      "text": "character",
+      "start": 1.277529468619856,
+      "end": 1.8190200646403232,
+      "phrase": 0
+    },
+    {
+      "text": "look",
+      "start": 1.8190200646403232,
+      "end": 2.1185896239125954,
+      "phrase": 0
+    },
+    {
+      "text": "different",
+      "start": 2.1185896239125954,
+      "end": 2.660080219933063,
+      "phrase": 0
+    },
+    {
+      "text": "in",
+      "start": 2.660080219933063,
+      "end": 2.8778631730368844,
+      "phrase": 0
+    },
+    {
+      "text": "every",
+      "start": 2.8778631730368844,
+      "end": 3.230430440727727,
+      "phrase": 0
+    },
+    {
+      "text": "shot?",
+      "start": 3.230430440727727,
+      "end": 3.53,
+      "phrase": 0
+    },
+    {
+      "text": "Well,",
+      "start": 3.59,
+      "end": 3.876905442441444,
+      "phrase": 1
+    },
+    {
+      "text": "it's",
+      "start": 3.876905442441444,
+      "end": 4.10946463394505,
+      "phrase": 1
+    },
+    {
+      "text": "because",
+      "start": 4.10946463394505,
+      "end": 4.5411393004857645,
+      "phrase": 1
+    },
+    {
+      "text": "you're",
+      "start": 4.5411393004857645,
+      "end": 4.878802006179023,
+      "phrase": 1
+    },
+    {
+      "text": "breaking",
+      "start": 4.878802006179023,
+      "end": 5.354674588613483,
+      "phrase": 1
+    },
+    {
+      "text": "three",
+      "start": 5.354674588613483,
+      "end": 5.692337294306741,
+      "phrase": 1
+    },
+    {
+      "text": "rules.",
+      "start": 5.692337294306741,
+      "end": 6.03,
+      "phrase": 1
+    },
+    {
+      "text": "Rule",
+      "start": 6.03,
+      "end": 6.4261940964620194,
+      "phrase": 2
+    },
+    {
+      "text": "one,",
+      "start": 6.4261940964620194,
+      "end": 6.7473402481963625,
+      "phrase": 2
+    },
+    {
+      "text": "make",
+      "start": 6.7473402481963625,
+      "end": 7.1435343446583826,
+      "phrase": 2
+    },
+    {
+      "text": "a",
+      "start": 7.1435343446583826,
+      "end": 7.431562008548546,
+      "phrase": 2
+    },
+    {
+      "text": "character",
+      "start": 7.431562008548546,
+      "end": 8.147707460556983,
+      "phrase": 2
+    },
+    {
+      "text": "sheet",
+      "start": 8.147707460556983,
+      "end": 8.613993388954333,
+      "phrase": 2
+    },
+    {
+      "text": "for",
+      "start": 8.613993388954333,
+      "end": 8.935139540688677,
+      "phrase": 2
+    },
+    {
+      "text": "every",
+      "start": 8.935139540688677,
+      "end": 9.401425469086027,
+      "phrase": 2
+    },
+    {
+      "text": "hero,",
+      "start": 9.401425469086027,
+      "end": 9.797619565548047,
+      "phrase": 2
+    },
+    {
+      "text": "every",
+      "start": 9.797619565548047,
+      "end": 10.263905493945398,
+      "phrase": 2
+    },
+    {
+      "text": "location,",
+      "start": 10.263905493945398,
+      "end": 10.921048510209886,
+      "phrase": 2
+    },
+    {
+      "text": "every",
+      "start": 10.921048510209886,
+      "end": 11.387334438607237,
+      "phrase": 2
+    },
+    {
+      "text": "object.",
+      "start": 11.387334438607237,
+      "end": 11.92,
+      "phrase": 2
+    },
+    {
+      "text": "Rule",
+      "start": 11.92,
+      "end": 12.281325359195257,
+      "phrase": 3
+    },
+    {
+      "text": "two,",
+      "start": 12.281325359195257,
+      "end": 12.574207685473713,
+      "phrase": 3
+    },
+    {
+      "text": "start",
+      "start": 12.574207685473713,
+      "end": 12.999456148462908,
+      "phrase": 3
+    },
+    {
+      "text": "each",
+      "start": 12.999456148462908,
+      "end": 13.360781507658166,
+      "phrase": 3
+    },
+    {
+      "text": "new",
+      "start": 13.360781507658166,
+      "end": 13.65366383393662,
+      "phrase": 3
+    },
+    {
+      "text": "shot",
+      "start": 13.65366383393662,
+      "end": 14.014989193131878,
+      "phrase": 3
+    },
+    {
+      "text": "from",
+      "start": 14.014989193131878,
+      "end": 14.376314552327138,
+      "phrase": 3
+    },
+    {
+      "text": "the",
+      "start": 14.376314552327138,
+      "end": 14.66919687860559,
+      "phrase": 3
+    },
+    {
+      "text": "last",
+      "start": 14.66919687860559,
+      "end": 15.030522237800849,
+      "phrase": 3
+    },
+    {
+      "text": "frame",
+      "start": 15.030522237800849,
+      "end": 15.455770700790044,
+      "phrase": 3
+    },
+    {
+      "text": "of",
+      "start": 15.455770700790044,
+      "end": 15.718449271830442,
+      "phrase": 3
+    },
+    {
+      "text": "the",
+      "start": 15.718449271830442,
+      "end": 16.011331598108896,
+      "phrase": 3
+    },
+    {
+      "text": "one",
+      "start": 16.011331598108896,
+      "end": 16.304213924387348,
+      "phrase": 3
+    },
+    {
+      "text": "before.",
+      "start": 16.304213924387348,
+      "end": 16.79,
+      "phrase": 3
+    },
+    {
+      "text": "Rule",
+      "start": 16.79,
+      "end": 17.093760234823925,
+      "phrase": 4
+    },
+    {
+      "text": "three,",
+      "start": 17.093760234823925,
+      "end": 17.451259562476448,
+      "phrase": 4
+    },
+    {
+      "text": "never",
+      "start": 17.451259562476448,
+      "end": 17.80875889012897,
+      "phrase": 4
+    },
+    {
+      "text": "take",
+      "start": 17.80875889012897,
+      "end": 18.112519124952893,
+      "phrase": 4
+    },
+    {
+      "text": "the",
+      "start": 18.112519124952893,
+      "end": 18.35874043752355,
+      "phrase": 4
+    },
+    {
+      "text": "first",
+      "start": 18.35874043752355,
+      "end": 18.716239765176073,
+      "phrase": 4
+    },
+    {
+      "text": "take.",
+      "start": 18.716239765176073,
+      "end": 19.02,
+      "phrase": 4
+    },
+    {
+      "text": "We",
+      "start": 19.02,
+      "end": 19.244250013597586,
+      "phrase": 5
+    },
+    {
+      "text": "throw",
+      "start": 19.244250013597586,
+      "end": 19.607286759343456,
+      "phrase": 5
+    },
+    {
+      "text": "away",
+      "start": 19.607286759343456,
+      "end": 19.915752030765344,
+      "phrase": 5
+    },
+    {
+      "text": "up",
+      "start": 19.915752030765344,
+      "end": 20.14000204436293,
+      "phrase": 5
+    },
+    {
+      "text": "to",
+      "start": 20.14000204436293,
+      "end": 20.36425205796052,
+      "phrase": 5
+    },
+    {
+      "text": "forty",
+      "start": 20.36425205796052,
+      "end": 20.727288803706386,
+      "phrase": 5
+    },
+    {
+      "text": "percent",
+      "start": 20.727288803706386,
+      "end": 21.19140214379268,
+      "phrase": 5
+    },
+    {
+      "text": "of",
+      "start": 21.19140214379268,
+      "end": 21.415652157390266,
+      "phrase": 5
+    },
+    {
+      "text": "what",
+      "start": 21.415652157390266,
+      "end": 21.724117428812157,
+      "phrase": 5
+    },
+    {
+      "text": "we",
+      "start": 21.724117428812157,
+      "end": 21.948367442409744,
+      "phrase": 5
+    },
+    {
+      "text": "generate.",
+      "start": 21.948367442409744,
+      "end": 22.46,
+      "phrase": 5
+    },
+    {
+      "text": "That's",
+      "start": 22.46,
+      "end": 22.90697616477218,
+      "phrase": 6
+    },
+    {
+      "text": "how",
+      "start": 22.90697616477218,
+      "end": 23.214823059759834,
+      "phrase": 6
+    },
+    {
+      "text": "we",
+      "start": 23.214823059759834,
+      "end": 23.490922964803946,
+      "phrase": 6
+    },
+    {
+      "text": "made",
+      "start": 23.490922964803946,
+      "end": 23.870709930176538,
+      "phrase": 6
+    },
+    {
+      "text": "two",
+      "start": 23.870709930176538,
+      "end": 24.178556825164193,
+      "phrase": 6
+    },
+    {
+      "text": "AI",
+      "start": 24.178556825164193,
+      "end": 24.454656730208306,
+      "phrase": 6
+    },
+    {
+      "text": "films",
+      "start": 24.454656730208306,
+      "end": 24.901632894980484,
+      "phrase": 6
+    },
+    {
+      "text": "with",
+      "start": 24.901632894980484,
+      "end": 25.281419860353076,
+      "phrase": 6
+    },
+    {
+      "text": "more",
+      "start": 25.281419860353076,
+      "end": 25.661206825725667,
+      "phrase": 6
+    },
+    {
+      "text": "than",
+      "start": 25.661206825725667,
+      "end": 26.04099379109826,
+      "phrase": 6
+    },
+    {
+      "text": "thirty",
+      "start": 26.04099379109826,
+      "end": 26.551600685361354,
+      "phrase": 6
+    },
+    {
+      "text": "million",
+      "start": 26.551600685361354,
+      "end": 27.123023835227823,
+      "phrase": 6
+    },
+    {
+      "text": "views.",
+      "start": 27.123023835227823,
+      "end": 27.57,
+      "phrase": 6
+    },
+    {
+      "text": "We",
+      "start": 27.57,
+      "end": 27.807784983351564,
+      "phrase": 7
+    },
+    {
+      "text": "are",
+      "start": 27.807784983351564,
+      "end": 28.072911365005968,
+      "phrase": 7
+    },
+    {
+      "text": "Lume",
+      "start": 28.072911365005968,
+      "end": 28.39999455333171,
+      "phrase": 7
+    },
+    {
+      "text": "Studio,",
+      "start": 28.39999455333171,
+      "end": 28.83974353416582,
+      "phrase": 7
+    },
+    {
+      "text": "and",
+      "start": 28.83974353416582,
+      "end": 29.104869915820224,
+      "phrase": 7
+    },
+    {
+      "text": "we",
+      "start": 29.104869915820224,
+      "end": 29.342654899171787,
+      "phrase": 7
+    },
+    {
+      "text": "teach",
+      "start": 29.342654899171787,
+      "end": 29.72760331080531,
+      "phrase": 7
+    },
+    {
+      "text": "all",
+      "start": 29.72760331080531,
+      "end": 29.992729692459715,
+      "phrase": 7
+    },
+    {
+      "text": "of",
+      "start": 29.992729692459715,
+      "end": 30.23051467581128,
+      "phrase": 7
+    },
+    {
+      "text": "this",
+      "start": 30.23051467581128,
+      "end": 30.55759786413702,
+      "phrase": 7
+    },
+    {
+      "text": "in",
+      "start": 30.55759786413702,
+      "end": 30.795382847488582,
+      "phrase": 7
+    },
+    {
+      "text": "School",
+      "start": 30.795382847488582,
+      "end": 31.235131828322697,
+      "phrase": 7
+    },
+    {
+      "text": "by",
+      "start": 31.235131828322697,
+      "end": 31.47291681167426,
+      "phrase": 7
+    },
+    {
+      "text": "Lume.",
+      "start": 31.47291681167426,
+      "end": 31.8,
+      "phrase": 7
+    },
+    {
+      "text": "Real",
+      "start": 31.8,
+      "end": 32.23144671530463,
+      "phrase": 8
+    },
+    {
+      "text": "creators,",
+      "start": 32.23144671530463,
+      "end": 32.947061103263756,
+      "phrase": 8
+    },
+    {
+      "text": "there's",
+      "start": 32.947061103263756,
+      "end": 33.52712226235484,
+      "phrase": 8
+    },
+    {
+      "text": "no",
+      "start": 33.52712226235484,
+      "end": 33.84077809572536,
+      "phrase": 8
+    },
+    {
+      "text": "fake",
+      "start": 33.84077809572536,
+      "end": 34.272224811029986,
+      "phrase": 8
+    },
+    {
+      "text": "gurus.",
+      "start": 34.272224811029986,
+      "end": 34.78,
+      "phrase": 8
+    },
+    {
+      "text": "It's",
+      "start": 34.78,
+      "end": 35.09129899666589,
+      "phrase": 9
+    },
+    {
+      "text": "thirty-nine",
+      "start": 35.09129899666589,
+      "end": 35.84098465882471,
+      "phrase": 9
+    },
+    {
+      "text": "dollars",
+      "start": 35.84098465882471,
+      "end": 36.41881557452138,
+      "phrase": 9
+    },
+    {
+      "text": "a",
+      "start": 36.41881557452138,
+      "end": 36.69801158013068,
+      "phrase": 9
+    },
+    {
+      "text": "month.",
+      "start": 36.69801158013068,
+      "end": 37.15,
+      "phrase": 9
+    },
+    {
+      "text": "The",
+      "start": 37.15,
+      "end": 37.40254278177206,
+      "phrase": 10
+    },
+    {
+      "text": "link,",
+      "start": 37.40254278177206,
+      "end": 37.714101736166626,
+      "phrase": 10
+    },
+    {
+      "text": "it's",
+      "start": 37.714101736166626,
+      "end": 37.96664451793869,
+      "phrase": 10
+    },
+    {
+      "text": "right",
+      "start": 37.96664451793869,
+      "end": 38.333322258969346,
+      "phrase": 10
+    },
+    {
+      "text": "below.",
+      "start": 38.333322258969346,
+      "end": 38.7,
+      "phrase": 10
+    }
+  ],
+  "kineticCaptionGroups": [
+    {
+      "id": "hook-question",
+      "startMs": 0,
+      "endMs": 3530,
+      "words": [
+        {
+          "id": "0-0",
+          "caption": {
+            "text": "So",
+            "startMs": 0,
+            "endMs": 218,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.6770833333333334,
+          "fontSize": 60,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-1",
+          "caption": {
+            "text": "why",
+            "startMs": 218,
+            "endMs": 461,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.1648148148148148,
+          "y": 0.6770833333333334,
+          "fontSize": 60,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-2",
+          "caption": {
+            "text": "does",
+            "startMs": 461,
+            "endMs": 760,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.29444444444444445,
+          "y": 0.6770833333333334,
+          "fontSize": 60,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-3",
+          "caption": {
+            "text": "your",
+            "startMs": 760,
+            "endMs": 1060,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.46296296296296297,
+          "y": 0.6770833333333334,
+          "fontSize": 60,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-4",
+          "caption": {
+            "text": "AI",
+            "startMs": 1060,
+            "endMs": 1278,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6314814814814815,
+          "y": 0.6770833333333334,
+          "fontSize": 88,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "0-5",
+          "caption": {
+            "text": "character",
+            "startMs": 1278,
+            "endMs": 1819,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7291666666666666,
+          "fontSize": 96,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "0-6",
+          "caption": {
+            "text": "look",
+            "startMs": 1819,
+            "endMs": 2119,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6472222222222223,
+          "y": 0.7291666666666666,
+          "fontSize": 69,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-7",
+          "caption": {
+            "text": "different",
+            "startMs": 2119,
+            "endMs": 2660,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7916666666666666,
+          "fontSize": 89,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "0-8",
+          "caption": {
+            "text": "in",
+            "startMs": 2660,
+            "endMs": 2878,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6064814814814815,
+          "y": 0.7916666666666666,
+          "fontSize": 66,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-9",
+          "caption": {
+            "text": "every",
+            "startMs": 2878,
+            "endMs": 3230,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.7055555555555556,
+          "y": 0.7916666666666666,
+          "fontSize": 66,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "0-10",
+          "caption": {
+            "text": "shot?",
+            "startMs": 3230,
+            "endMs": 3530,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.9324074074074075,
+          "y": 0.7916666666666666,
+          "fontSize": 75,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "hook-bridge",
+      "startMs": 3590,
+      "endMs": 6030,
+      "words": [
+        {
+          "id": "1-0",
+          "caption": {
+            "text": "Well,",
+            "startMs": 3590,
+            "endMs": 3877,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.3802083333333333,
+          "fontSize": 68,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "1-1",
+          "caption": {
+            "text": "it's",
+            "startMs": 3877,
+            "endMs": 4109,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3074074074074074,
+          "y": 0.3802083333333333,
+          "fontSize": 68,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "1-2",
+          "caption": {
+            "text": "because",
+            "startMs": 4109,
+            "endMs": 4541,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.49722222222222223,
+          "y": 0.3802083333333333,
+          "fontSize": 78,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "1-3",
+          "caption": {
+            "text": "you're",
+            "startMs": 4541,
+            "endMs": 4879,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.8648148148148148,
+          "y": 0.3802083333333333,
+          "fontSize": 68,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "character-sheet-speaker",
+      "startMs": 6750,
+      "endMs": 8610,
+      "words": [
+        {
+          "id": "2-2",
+          "caption": {
+            "text": "make",
+            "startMs": 6747,
+            "endMs": 7144,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.24074074074074073,
+          "y": 0.08072916666666667,
+          "fontSize": 78,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "2-3",
+          "caption": {
+            "text": "a",
+            "startMs": 7144,
+            "endMs": 7432,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4564814814814815,
+          "y": 0.08072916666666667,
+          "fontSize": 78,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "2-4",
+          "caption": {
+            "text": "character",
+            "startMs": 7432,
+            "endMs": 8148,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.24074074074074073,
+          "y": 0.12760416666666666,
+          "fontSize": 91,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "2-5",
+          "caption": {
+            "text": "sheet",
+            "startMs": 8148,
+            "endMs": 8614,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.7851851851851852,
+          "y": 0.12760416666666666,
+          "fontSize": 91,
+          "role": "key",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "character-sheet-staircase",
+      "startMs": 8610,
+      "endMs": 11240,
+      "words": []
+    },
+    {
+      "id": "rule-two",
+      "startMs": 12370,
+      "endMs": 16790,
+      "words": [
+        {
+          "id": "3-2",
+          "caption": {
+            "text": "start",
+            "startMs": 12574,
+            "endMs": 12999,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.6614583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-3",
+          "caption": {
+            "text": "each",
+            "startMs": 12999,
+            "endMs": 13361,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3138888888888889,
+          "y": 0.6614583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-4",
+          "caption": {
+            "text": "new",
+            "startMs": 13361,
+            "endMs": 13654,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.5083333333333333,
+          "y": 0.6614583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-5",
+          "caption": {
+            "text": "shot",
+            "startMs": 13654,
+            "endMs": 14015,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6574074074074074,
+          "y": 0.6614583333333334,
+          "fontSize": 91,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "3-6",
+          "caption": {
+            "text": "from",
+            "startMs": 14015,
+            "endMs": 14376,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7239583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-7",
+          "caption": {
+            "text": "the",
+            "startMs": 14376,
+            "endMs": 14669,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.26851851851851855,
+          "y": 0.7239583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-8",
+          "caption": {
+            "text": "last",
+            "startMs": 14669,
+            "endMs": 15031,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.41759259259259257,
+          "y": 0.7239583333333334,
+          "fontSize": 93,
+          "role": "key",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-9",
+          "caption": {
+            "text": "frame",
+            "startMs": 15031,
+            "endMs": 15456,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6722222222222223,
+          "y": 0.7239583333333334,
+          "fontSize": 93,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "3-10",
+          "caption": {
+            "text": "of",
+            "startMs": 15456,
+            "endMs": 15718,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7916666666666666,
+          "fontSize": 67,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-11",
+          "caption": {
+            "text": "the",
+            "startMs": 15718,
+            "endMs": 16011,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.17407407407407408,
+          "y": 0.7916666666666666,
+          "fontSize": 67,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-12",
+          "caption": {
+            "text": "one",
+            "startMs": 16011,
+            "endMs": 16304,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3175925925925926,
+          "y": 0.7916666666666666,
+          "fontSize": 67,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "3-13",
+          "caption": {
+            "text": "before.",
+            "startMs": 16304,
+            "endMs": 16790,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.46111111111111114,
+          "y": 0.7916666666666666,
+          "fontSize": 71,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        }
+      ]
+    },
+    {
+      "id": "rule-three",
+      "startMs": 17450,
+      "endMs": 19020,
+      "words": [
+        {
+          "id": "4-2",
+          "caption": {
+            "text": "never",
+            "startMs": 17451,
+            "endMs": 17809,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.2824074074074074,
+          "y": 0.15885416666666666,
+          "fontSize": 95,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "4-3",
+          "caption": {
+            "text": "take",
+            "startMs": 17809,
+            "endMs": 18113,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6037037037037037,
+          "y": 0.15885416666666666,
+          "fontSize": 82,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "4-4",
+          "caption": {
+            "text": "the",
+            "startMs": 18113,
+            "endMs": 18359,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.2824074074074074,
+          "y": 0.21614583333333334,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "4-5",
+          "caption": {
+            "text": "first",
+            "startMs": 18359,
+            "endMs": 18716,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.44351851851851853,
+          "y": 0.21614583333333334,
+          "fontSize": 101,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "4-6",
+          "caption": {
+            "text": "take.",
+            "startMs": 18716,
+            "endMs": 19020,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.7842592592592592,
+          "y": 0.21614583333333334,
+          "fontSize": 83,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "take-selection",
+      "startMs": 19020,
+      "endMs": 22460,
+      "words": [
+        {
+          "id": "5-0",
+          "caption": {
+            "text": "We",
+            "startMs": 19020,
+            "endMs": 19244,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07592592592592592,
+          "y": 0.4322916666666667,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-1",
+          "caption": {
+            "text": "throw",
+            "startMs": 19244,
+            "endMs": 19607,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.18796296296296297,
+          "y": 0.4322916666666667,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-2",
+          "caption": {
+            "text": "away",
+            "startMs": 19607,
+            "endMs": 19916,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.44722222222222224,
+          "y": 0.4322916666666667,
+          "fontSize": 84,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "5-3",
+          "caption": {
+            "text": "up",
+            "startMs": 19916,
+            "endMs": 20140,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07592592592592592,
+          "y": 0.4973958333333333,
+          "fontSize": 84,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-4",
+          "caption": {
+            "text": "to",
+            "startMs": 20140,
+            "endMs": 20364,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.19814814814814816,
+          "y": 0.4973958333333333,
+          "fontSize": 84,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-5",
+          "caption": {
+            "text": "40",
+            "startMs": 20364,
+            "endMs": 20727,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.32037037037037036,
+          "y": 0.4973958333333333,
+          "fontSize": 160,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "5-6",
+          "caption": {
+            "text": "%",
+            "startMs": 20727,
+            "endMs": 21191,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.5407407407407407,
+          "y": 0.4973958333333333,
+          "fontSize": 160,
+          "role": "key",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-7",
+          "caption": {
+            "text": "of",
+            "startMs": 21191,
+            "endMs": 21416,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07592592592592592,
+          "y": 0.5989583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-8",
+          "caption": {
+            "text": "what",
+            "startMs": 21416,
+            "endMs": 21724,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.17962962962962964,
+          "y": 0.5989583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-9",
+          "caption": {
+            "text": "we",
+            "startMs": 21724,
+            "endMs": 21948,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.37407407407407406,
+          "y": 0.5989583333333334,
+          "fontSize": 70,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "5-10",
+          "caption": {
+            "text": "generate.",
+            "startMs": 21948,
+            "endMs": 22460,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4777777777777778,
+          "y": 0.5989583333333334,
+          "fontSize": 80,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        }
+      ]
+    },
+    {
+      "id": "film-payoff",
+      "startMs": 22460,
+      "endMs": 27570,
+      "words": [
+        {
+          "id": "6-0",
+          "caption": {
+            "text": "That's",
+            "startMs": 22460,
+            "endMs": 22907,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.6770833333333334,
+          "fontSize": 64,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-1",
+          "caption": {
+            "text": "how",
+            "startMs": 22907,
+            "endMs": 23215,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.33611111111111114,
+          "y": 0.6770833333333334,
+          "fontSize": 64,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-2",
+          "caption": {
+            "text": "we",
+            "startMs": 23215,
+            "endMs": 23491,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4740740740740741,
+          "y": 0.6770833333333334,
+          "fontSize": 64,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-3",
+          "caption": {
+            "text": "made",
+            "startMs": 23491,
+            "endMs": 23871,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.5703703703703704,
+          "y": 0.6770833333333334,
+          "fontSize": 64,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-4",
+          "caption": {
+            "text": "two",
+            "startMs": 23871,
+            "endMs": 24179,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7213541666666666,
+          "fontSize": 86,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-5",
+          "caption": {
+            "text": "AI",
+            "startMs": 24179,
+            "endMs": 24455,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.25462962962962965,
+          "y": 0.7213541666666666,
+          "fontSize": 86,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-6",
+          "caption": {
+            "text": "films",
+            "startMs": 24455,
+            "endMs": 24902,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.37962962962962965,
+          "y": 0.7213541666666666,
+          "fontSize": 94,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "6-7",
+          "caption": {
+            "text": "with",
+            "startMs": 24902,
+            "endMs": 25281,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7760416666666666,
+          "fontSize": 65,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-8",
+          "caption": {
+            "text": "more",
+            "startMs": 25281,
+            "endMs": 25661,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.25555555555555554,
+          "y": 0.7760416666666666,
+          "fontSize": 65,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-9",
+          "caption": {
+            "text": "than",
+            "startMs": 25661,
+            "endMs": 26041,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.43703703703703706,
+          "y": 0.7760416666666666,
+          "fontSize": 65,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-10",
+          "caption": {
+            "text": "thirty",
+            "startMs": 26041,
+            "endMs": 26552,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.8229166666666666,
+          "fontSize": 59,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "6-11",
+          "caption": {
+            "text": "million",
+            "startMs": 26552,
+            "endMs": 27123,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.31666666666666665,
+          "y": 0.8229166666666666,
+          "fontSize": 67,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "6-12",
+          "caption": {
+            "text": "views.",
+            "startMs": 27123,
+            "endMs": 27570,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6342592592592593,
+          "y": 0.8229166666666666,
+          "fontSize": 59,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "studio-intro",
+      "startMs": 27570,
+      "endMs": 28990,
+      "words": [
+        {
+          "id": "7-0",
+          "caption": {
+            "text": "We",
+            "startMs": 27570,
+            "endMs": 27808,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.140625,
+          "fontSize": 84,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-1",
+          "caption": {
+            "text": "are",
+            "startMs": 27808,
+            "endMs": 28073,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.1962962962962963,
+          "y": 0.140625,
+          "fontSize": 84,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-2",
+          "caption": {
+            "text": "Lume",
+            "startMs": 28073,
+            "endMs": 28400,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.1953125,
+          "fontSize": 115,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "7-3",
+          "caption": {
+            "text": "Studio,",
+            "startMs": 28400,
+            "endMs": 28840,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3851851851851852,
+          "y": 0.1953125,
+          "fontSize": 101,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "school-lesson",
+      "startMs": 28840,
+      "endMs": 31800,
+      "words": [
+        {
+          "id": "7-4",
+          "caption": {
+            "text": "and",
+            "startMs": 28840,
+            "endMs": 29105,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.6458333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-5",
+          "caption": {
+            "text": "we",
+            "startMs": 29105,
+            "endMs": 29343,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.22777777777777777,
+          "y": 0.6458333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-6",
+          "caption": {
+            "text": "teach",
+            "startMs": 29343,
+            "endMs": 29728,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.33425925925925926,
+          "y": 0.6458333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-7",
+          "caption": {
+            "text": "all",
+            "startMs": 29728,
+            "endMs": 29993,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.703125,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-8",
+          "caption": {
+            "text": "of",
+            "startMs": 29993,
+            "endMs": 30231,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.2351851851851852,
+          "y": 0.703125,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-9",
+          "caption": {
+            "text": "this",
+            "startMs": 30231,
+            "endMs": 30558,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3472222222222222,
+          "y": 0.703125,
+          "fontSize": 88,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "7-10",
+          "caption": {
+            "text": "in",
+            "startMs": 30558,
+            "endMs": 30795,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.7708333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-11",
+          "caption": {
+            "text": "School",
+            "startMs": 30795,
+            "endMs": 31235,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.18055555555555555,
+          "y": 0.7708333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-12",
+          "caption": {
+            "text": "by",
+            "startMs": 31235,
+            "endMs": 31473,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4740740740740741,
+          "y": 0.7708333333333334,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "7-13",
+          "caption": {
+            "text": "Lume.",
+            "startMs": 31473,
+            "endMs": 31800,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.5805555555555556,
+          "y": 0.7708333333333334,
+          "fontSize": 93,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        }
+      ]
+    },
+    {
+      "id": "creators",
+      "startMs": 31800,
+      "endMs": 34750,
+      "words": [
+        {
+          "id": "8-0",
+          "caption": {
+            "text": "Real",
+            "startMs": 31800,
+            "endMs": 32231,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.14322916666666666,
+          "fontSize": 98,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "8-1",
+          "caption": {
+            "text": "creators,",
+            "startMs": 32231,
+            "endMs": 32947,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.3416666666666667,
+          "y": 0.14322916666666666,
+          "fontSize": 104,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "8-2",
+          "caption": {
+            "text": "there's",
+            "startMs": 32947,
+            "endMs": 33527,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.5703125,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "8-3",
+          "caption": {
+            "text": "no",
+            "startMs": 33527,
+            "endMs": 33841,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.41388888888888886,
+          "y": 0.5703125,
+          "fontSize": 72,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "8-4",
+          "caption": {
+            "text": "fake",
+            "startMs": 33841,
+            "endMs": 34272,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.625,
+          "fontSize": 127,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "8-5",
+          "caption": {
+            "text": "gurus.",
+            "startMs": 34272,
+            "endMs": 34780,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4166666666666667,
+          "y": 0.625,
+          "fontSize": 112,
+          "role": "key",
+          "entrance": "fade",
+          "enterMs": 110
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "startMs": 34780,
+      "endMs": 37150,
+      "words": [
+        {
+          "id": "9-0",
+          "caption": {
+            "text": "It's",
+            "startMs": 34780,
+            "endMs": 35091,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.53125,
+          "fontSize": 75,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "9-1",
+          "caption": {
+            "text": "thirty-nine",
+            "startMs": 35091,
+            "endMs": 35841,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.07407407407407407,
+          "y": 0.5833333333333334,
+          "fontSize": 82,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "9-2",
+          "caption": {
+            "text": "dollars",
+            "startMs": 35841,
+            "endMs": 36419,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6722222222222223,
+          "y": 0.5833333333333334,
+          "fontSize": 75,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "9-3",
+          "caption": {
+            "text": "a",
+            "startMs": 36419,
+            "endMs": 36698,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4722222222222222,
+          "y": 0.640625,
+          "fontSize": 76,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "9-4",
+          "caption": {
+            "text": "month.",
+            "startMs": 36698,
+            "endMs": 37150,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.5351851851851852,
+          "y": 0.640625,
+          "fontSize": 91,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "startMs": 37150,
+      "endMs": 40000,
+      "words": [
+        {
+          "id": "10-0",
+          "caption": {
+            "text": "The",
+            "startMs": 37150,
+            "endMs": 37403,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.0787037037037037,
+          "y": 0.4427083333333333,
+          "fontSize": 89,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "10-1",
+          "caption": {
+            "text": "link,",
+            "startMs": 37403,
+            "endMs": 37714,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.26481481481481484,
+          "y": 0.4427083333333333,
+          "fontSize": 113,
+          "role": "key",
+          "entrance": "wipe",
+          "enterMs": 185
+        },
+        {
+          "id": "10-2",
+          "caption": {
+            "text": "it's",
+            "startMs": 37714,
+            "endMs": 37967,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.6444444444444445,
+          "y": 0.4427083333333333,
+          "fontSize": 89,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "10-3",
+          "caption": {
+            "text": "right",
+            "startMs": 37967,
+            "endMs": 38333,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.0787037037037037,
+          "y": 0.5052083333333334,
+          "fontSize": 112,
+          "role": "support",
+          "entrance": "fade",
+          "enterMs": 110
+        },
+        {
+          "id": "10-4",
+          "caption": {
+            "text": "below.",
+            "startMs": 38333,
+            "endMs": 38700,
+            "timestampMs": null,
+            "confidence": null
+          },
+          "x": 0.4546296296296296,
+          "y": 0.5052083333333334,
+          "fontSize": 133,
+          "role": "italic",
+          "entrance": "wipe",
+          "enterMs": 185
+        }
+      ]
+    }
+  ]
+}

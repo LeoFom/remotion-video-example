@@ -1,0 +1,30 @@
+
+<template id="school-template">
+  <style>
+  @font-face {font-family:Bahnschrift;src:local('Bahnschrift');}
+  @font-face {font-family:'Arial Narrow';src:local('Arial Narrow');}
+  * { box-sizing:border-box; }
+  #root { position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#070A08;color:#F7FAF5;font-family:Arial,sans-serif; }
+  .plain { position:absolute;inset:0;background:#070A08; }
+  .title { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-weight:900;letter-spacing:-2px;line-height:.97;color:#F7FAF5; }
+  .panel { overflow:hidden;border-radius:30px;border:2px solid #F7FAF524;background:#111812;box-shadow:0 35px 85px rgba(0,0,0,.52); }
+  .badge { position:absolute;left:86px;top:455px;width:910px;text-align:center;z-index:8;transform-origin:left top; }
+  .badge-number { font-family:Bahnschrift,'Arial Narrow',sans-serif;font-size:390px;font-weight:900;line-height:.84;color:#79FF18; }
+  .badge-label { font-family:Arial,sans-serif;font-size:48px;letter-spacing:7px;font-weight:900;color:#F7FAF5; }
+</style>
+  <div id="root" data-composition-id="school" data-width="1080" data-height="1920" data-duration="4.233333333333">
+  <div class="plain"></div>
+  <div id="school-speaker-wrap" style="position:absolute;inset:0">
+    <video id="school-speaker" class="clip" data-start="0" data-duration="1.433333333333" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/speaker_lume.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,#000b,transparent 55%,#0008)"></div>
+  </div>
+  <div id="school-lesson">
+    <div class="title" style="position:absolute;left:80px;top:245px;font-size:82px">SCHOOL BY <span style="color:#79FF18">LUME</span></div>
+    <div class="panel" style="position:absolute;left:73px;top:465px;width:934px;height:680px">
+      <video id="school-classroom" class="clip" data-start="1.433333333333" data-duration="2.8" data-media-start="5" data-hf-media-start-basis="local" data-track-index="0" muted playsinline src="assets/classroom_source.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+    </div>
+    <div style="position:absolute;left:82px;top:1190px;font-family:Arial,sans-serif;font-size:27px;font-weight:800;letter-spacing:2px;color:#ADB9AC">REAL SCHOOL PAGE · SOURCE FOOTAGE</div>
+  </div>
+</div>
+  <script>window.Migration.bind('school', 4.233333333333);</script>
+</template>
