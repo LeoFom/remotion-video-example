@@ -36,7 +36,7 @@ export const Captions: React.FC = () => {
         return (
           <span key={`${groupStart + index}-${word.text}`} style={{
             display: 'inline-block',
-            fontFamily: italicWords.has(key) ? 'Georgia, serif' : theme.fonts.display,
+            fontFamily: italicWords.has(key) ? theme.fonts.italic : theme.fonts.display,
             fontStyle: italicWords.has(key) ? 'italic' : 'normal',
             fontSize: size,
             fontWeight: italicWords.has(key) ? 700 : 850,

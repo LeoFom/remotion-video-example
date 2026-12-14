@@ -19,7 +19,7 @@ const SnapWord: React.FC<{
   const {fps} = useVideoConfig();
   const start = toFrames(fps, at);
   const scale = interpolate(frame, [start, start + 3], [0.83, 1], {easing: theme.ease.out, extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  return <div style={{position: 'absolute', left, top, opacity: frame >= start ? 1 : 0, transform: `scale(${scale})`, transformOrigin: 'left center', fontFamily: italic ? 'Georgia, serif' : theme.fonts.display, fontStyle: italic ? 'italic' : 'normal', fontSize: size, fontWeight: 900, lineHeight: 0.95, letterSpacing: -3, color, whiteSpace: 'nowrap'}}>{text}</div>;
+  return <div style={{position: 'absolute', left, top, opacity: frame >= start ? 1 : 0, transform: `scale(${scale})`, transformOrigin: 'left center', fontFamily: italic ? theme.fonts.italic : theme.fonts.display, fontStyle: italic ? 'italic' : 'normal', fontSize: size, fontWeight: italic ? 700 : 900, lineHeight: 0.95, letterSpacing: -3, color, whiteSpace: 'nowrap'}}>{text}</div>;
 };
 
 const PortraitPair: React.FC<{index: number}> = ({index}) => {

@@ -1,8 +1,8 @@
-import React from 'react';
+import React, {useMemo} from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useVideoConfig} from 'remotion';
 import {BgMesh, Grade, GrainAndVignette} from './components/Motion';
 import {KineticCaptions} from './components/KineticCaptions';
-import {kineticCaptionGroups} from './components/kineticCaptionData';
+import {buildKineticCaptionGroups} from './components/kineticCaptionData';
 import {CallToActionV4, CreatorsV4, HookV4, PayoffV4, RuleOneV4, RuleThreeV4, RuleTwoV4, SchoolV4} from './scenes/ScenesV4';
 import {cuts, wordStart} from './timing';
 import {theme, toFrames} from './theme';
@@ -20,13 +20,15 @@ const sceneList = [
 
 export const SchoolByLume: React.FC = () => {
   const {fps} = useVideoConfig();
+  const kineticCaptionGroups = useMemo(buildKineticCaptionGroups, []);
   const hits = [cuts.rule1, cuts.rule2, cuts.rule3];
   const softHits = [wordStart(2,'every'),wordStart(2,'every',1),wordStart(2,'every',2),wordStart(5,'forty'),wordStart(6,'thirty')];
   const slides=[0.92,1.84,2.76,wordStart(3,'last')];
   return (
     <AbsoluteFill
       style={{
-        translate: '6px 0px'
+        translate: '6px 0px',
+        fontSynthesis: 'none',
       }}
     >
       <BgMesh />

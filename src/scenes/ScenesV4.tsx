@@ -9,7 +9,7 @@ const green = theme.colors.hero;
 const bg = theme.colors.bg;
 const ease = theme.ease.out;
 const pos = (frame: number, fps: number, start: number, duration = 0.18) => interpolate(frame, [toFrames(fps, start), toFrames(fps, start + duration)], [0, 1], {easing: ease, extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-const Title: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => <div style={{fontFamily: theme.fonts.display, fontWeight: 900, letterSpacing: -2, lineHeight: 0.97, color: light, ...style}}>{children}</div>;
+const Title: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => <div style={{fontFamily: theme.fonts.display, fontWeight: 700, letterSpacing: -2, lineHeight: 0.97, color: light, ...style}}>{children}</div>;
 const Plain: React.FC = () => <AbsoluteFill style={{background: bg}} />;
 const At: React.FC<{at: number; children: React.ReactNode; style?: React.CSSProperties; duration?: number}> = ({at, children, style, duration = 0.18}) => {const f = useCurrentFrame(); const {fps} = useVideoConfig(); const p = pos(f, fps, at, duration); return <div style={{...style, opacity: p, transform: `translateY(${(1-p)*19}px) scale(${0.98+p*0.02})`}}>{children}</div>};
 
@@ -17,8 +17,8 @@ const RuleBadge: React.FC<{number: number}> = ({number}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const p = pos(f, fps, 0.33, 0.33);
   return <div style={{position: 'absolute', left: 86 + p*0, top: 455-p*280, width: 910-p*760, textAlign: p > 0.8 ? 'left' : 'center', zIndex: 8, transform: `scale(${1-p*0.3})`, transformOrigin: 'left top'}}>
-    <div style={{fontFamily: theme.fonts.display, fontSize: 390-p*205, fontWeight: 900, lineHeight: 0.84, color: green}}>{number}</div>
-    <div style={{fontFamily: theme.fonts.body, fontSize: 48, letterSpacing: 7, fontWeight: 900, color: light}}>RULE</div>
+    <div style={{fontFamily: theme.fonts.number, fontSize: 390-p*205, fontWeight: 700, lineHeight: 0.84, color: green}}>{number}</div>
+    <div style={{fontFamily: theme.fonts.label, fontSize: 48, letterSpacing: 7, fontWeight: 600, color: light}}>RULE</div>
   </div>;
 };
 
@@ -59,7 +59,7 @@ const StepCard: React.FC<{file:string; label:string; keyWord:string; x:number; y
       }}
     /></div>
     <div style={{marginTop:12,fontFamily:theme.fonts.display,fontSize:50,fontWeight:900,whiteSpace:'nowrap',color:light}}>EVERY <span style={{color:green}}>{keyWord}</span></div>
-    <div style={{fontFamily:theme.fonts.body,fontSize:21,letterSpacing:2,color:theme.colors.muted}}>{label}</div>
+    <div style={{fontFamily:theme.fonts.label,fontSize:25,fontWeight:600,letterSpacing:2,color:theme.colors.muted}}>{label}</div>
   </div>;
 };
 
@@ -127,9 +127,9 @@ export const RuleTwoV4: React.FC = () => {
 
           <div
             style={{
-              fontFamily: theme.fonts.body,
+              fontFamily: theme.fonts.label,
               fontSize: 28,
-              fontWeight: 800,
+              fontWeight: 600,
               color: light,
               marginTop: 17,
             }}
@@ -170,9 +170,9 @@ export const RuleTwoV4: React.FC = () => {
           </Panel>
           <div
             style={{
-              fontFamily: theme.fonts.body,
+              fontFamily: theme.fonts.label,
               fontSize: 28,
-              fontWeight: 800,
+              fontWeight: 600,
               color: light,
               marginTop: 17,
             }}
@@ -226,7 +226,7 @@ export const PayoffV4: React.FC = () => {
   return <AbsoluteFill><Plain/>
     <div style={{position:'absolute',left:70,top:260,width:940,height:425}}><Panel style={{width:'100%',height:'100%'}}><Clip file="alien_film.mp4" start={15}/></Panel></div>
     <div style={{position:'absolute',left:70,top:725,width:940,height:425}}><Panel style={{width:'100%',height:'100%'}}><Clip file="water_film.mp4" start={3}/></Panel></div>
-    {t>=n && <At at={n} style={{position:'absolute',left:120,top:1160,width:840,textAlign:'center',background:'#070A08d9',borderRadius:16,padding:'10px 0'}}><Title style={{fontSize:112,color:green}}>30M+ <span style={{fontSize:70,color:light}}>VIEWS</span></Title></At>}
+    {t>=n && <At at={n} style={{position:'absolute',left:120,top:1160,width:840,textAlign:'center',background:'#070A08d9',borderRadius:16,padding:'10px 0'}}><Title style={{fontFamily:theme.fonts.number,fontWeight:700,fontSize:112,color:green}}>30M+ <span style={{fontFamily:theme.fonts.display,fontWeight:900,fontSize:70,color:light}}>VIEWS</span></Title></At>}
   </AbsoluteFill>;
 };
 
@@ -258,7 +258,7 @@ export const CallToActionV4: React.FC = () => {
   const shrink=pos(f,fps,link-0.08,0.25);
   return <AbsoluteFill><Plain/>
     <div style={{position:'absolute',left:75,top:280,width:930,textAlign:'center',fontFamily:theme.fonts.body,fontWeight:900,fontSize:42,letterSpacing:5,color:light}}>SCHOOL BY <span style={{color:green}}>LUME</span></div>
-    <div style={{position:'absolute',left:78,top:485,width:924,textAlign:'center',transform:`translateY(${-shrink*110}px) scale(${1-shrink*0.28})`}}><Title style={{fontSize:270,color:green}}>$39</Title><Title style={{fontSize:86}}>/ MONTH</Title></div>
+    <div style={{position:'absolute',left:78,top:485,width:924,textAlign:'center',transform:`translateY(${-shrink*110}px) scale(${1-shrink*0.28})`}}><Title style={{fontFamily:theme.fonts.number,fontWeight:700,fontSize:270,color:green}}>$39</Title><Title style={{fontSize:86}}>/ MONTH</Title></div>
     {t>=link && <>
       <At at={below} style={{position:'absolute',left:460,top:1370}}><svg width="160" height="220" viewBox="0 0 160 220"><path d="M80 15v160M28 130l52 52 52-52" fill="none" stroke={green} strokeWidth="15" strokeLinecap="round" strokeLinejoin="round"/></svg></At>
     </>}

@@ -1,4 +1,5 @@
 import {Easing} from 'remotion';
+import {fontFamilies} from './fonts';
 
 export const theme = {
   colors: {
@@ -10,10 +11,7 @@ export const theme = {
     hero: '#79FF18',
     danger: '#FF7068',
   },
-  fonts: {
-    display: 'Bahnschrift, Arial Narrow, sans-serif',
-    body: 'Arial, sans-serif',
-  },
+  fonts: fontFamilies,
   spring: {
     smooth: {damping: 24, stiffness: 125, mass: 0.9},
     fast: {damping: 19, stiffness: 210, mass: 0.75},

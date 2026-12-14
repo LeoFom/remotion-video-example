@@ -9,8 +9,8 @@ const measureContext = typeof document === 'undefined' ? null : document.createE
 
 const measuredAdvance = (text: string, size: number, role: KineticWord['role'], gap: number) => {
   if (!measureContext) return Math.ceil(text.length * size * 0.7 + gap);
-  const family = role === 'italic' ? 'Georgia, Times New Roman, serif' : theme.fonts.display;
-  const weight = role === 'italic' ? 700 : role === 'key' ? 900 : 750;
+  const family = role === 'italic' ? theme.fonts.italic : theme.fonts.display;
+  const weight = role === 'italic' ? 700 : role === 'key' ? 800 : 700;
   measureContext.font = `${role === 'italic' ? 'italic ' : ''}${weight} ${size}px ${family}`;
   return Math.ceil(measureContext.measureText(text).width + gap);
 };
@@ -42,7 +42,8 @@ const group = (id: string, start: number, end: number, lines: Line[]): KineticGr
   id, startMs: Math.round(start * 1000), endMs: Math.round(end * 1000), words: lines.flatMap(placeLine),
 });
 
-export const kineticCaptionGroups: KineticGroup[] = [
+// Build only after FontGate has loaded the exact faces used by canvas measurement.
+export const buildKineticCaptionGroups = (): KineticGroup[] => [
   group('hook-question', 0, 3.53, [
     {phrase: 0, indices: [0, 1, 2, 3, 4], x: 80, y: 1300, size: 60, marks: {4: {size: 88, role: 'key', entrance: 'wipe'}}},
     {phrase: 0, indices: [5, 6], x: 80, y: 1400, size: 69, marks: {5: {size: 96, role: 'key', entrance: 'wipe'}}},
@@ -107,4 +108,3 @@ export const kineticCaptionGroups: KineticGroup[] = [
 
 // A group may deliberately omit words represented by existing editorial graphics
 // (RULE 1/2/3). Every other recorded word has one kinetic slot.
-export const kineticCaptionCoverage = kineticCaptionGroups.flatMap(g => g.words.map(w => w.id));
