@@ -9,13 +9,13 @@
   },
   "private": true,
   "dependencies": {
-    "@remotion/cli": "4.0.549",
+    "@remotion/cli": "4.0.419",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.549"
+    "remotion": "4.0.419"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "4.0.549",
+    "@remotion/eslint-config-flat": "4.0.419",
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",

@@ -16,9 +16,9 @@ const At: React.FC<{at: number; children: React.ReactNode; style?: React.CSSProp
 const RuleBadge: React.FC<{number: number}> = ({number}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const p = pos(f, fps, 0.33, 0.33);
-  return <div style={{position: 'absolute', left: 86 + p*0, top: 505-p*280, width: 910-p*760, textAlign: p > 0.8 ? 'left' : 'center', zIndex: 8, transform: `scale(${1-p*0.3})`, transformOrigin: 'left top'}}>
-    <div style={{fontFamily: theme.fonts.body, fontSize: 48, letterSpacing: 7, fontWeight: 900, color: light}}>RULE</div>
+  return <div style={{position: 'absolute', left: 86 + p*0, top: 455-p*280, width: 910-p*760, textAlign: p > 0.8 ? 'left' : 'center', zIndex: 8, transform: `scale(${1-p*0.3})`, transformOrigin: 'left top'}}>
     <div style={{fontFamily: theme.fonts.display, fontSize: 390-p*205, fontWeight: 900, lineHeight: 0.84, color: green}}>{number}</div>
+    <div style={{fontFamily: theme.fonts.body, fontSize: 48, letterSpacing: 7, fontWeight: 900, color: light}}>RULE</div>
   </div>;
 };
 
@@ -37,9 +37,11 @@ export const HookV4: React.FC = () => {
   return <AbsoluteFill><Plain />
     <div style={{position:'absolute',left:75,top:260,width:930,opacity:titleOut}}><Title style={{fontSize:113}}><span style={{color:green}}>DIFFERENT</span><br/>IN EVERY<br/>SHOT?</Title></div>
     <div style={{position:'absolute',left:70,top:810-bridge*490,width:2750,height:470,transform:`translateX(${move}px) scale(${1-bridge*0.2})`,transformOrigin:'left top',display:'flex',gap:20}}>
-      {Array.from({length:8},(_,i)=><div key={i} style={{width:330,height:435,flex:'0 0 330px',borderRadius:18,overflow:'hidden',border:`2px solid ${light}50`,background:'#222'}}><Img src={staticFile(`assets/face_${i+1}.png`)} style={{width:'100%',height:'100%',objectFit:'cover'}}/></div>)}
+      {Array.from({length:8},(_,i)=><div key={i} style={{width:330,height:435,flex:'0 0 330px',borderRadius:18,overflow:'hidden',border:`2px solid ${light}50`,background:'#222'}}><Img
+        src={staticFile(`assets/face_${i+1}.png`)}
+        style={{width:'100%',height:'100%',objectFit:'cover'}}
+      /></div>)}
     </div>
-    {bridge>0 && <div style={{position:'absolute',left:78,top:615,opacity:bridge,fontFamily:theme.fonts.body,fontSize:27,letterSpacing:3,fontWeight:800,color:theme.colors.muted}}>THE FIX STARTS HERE</div>}
     {words.map(w=><div key={w.text} style={{position:'absolute',left:w.x,top:w.y,fontFamily:theme.fonts.display,fontSize:w.size,fontWeight:900,lineHeight:1,letterSpacing:-4,color:w.color??light,opacity:t>=w.at?1:0,transform:`scale(${t>=w.at?1:0.88})`,transformOrigin:'left center',zIndex:2}}>{w.text}</div>)}
   </AbsoluteFill>;
 };
@@ -47,7 +49,15 @@ export const HookV4: React.FC = () => {
 const StepCard: React.FC<{file:string; label:string; keyWord:string; x:number; y:number; at:number}> = ({file,label,keyWord,x,y,at}) => {
   const f=useCurrentFrame(); const {fps}=useVideoConfig(); const p=pos(f,fps,at,0.22);
   return <div style={{position:'absolute',left:x,top:y,width:430,opacity:p,transform:`translateY(${(1-p)*17}px) scale(${0.97+p*0.03})`,transformOrigin:'top left'}}>
-    <div style={{width:430,height:230,overflow:'hidden',border:`2px solid ${light}55`,borderRadius:18,background:theme.colors.surface}}><Img src={staticFile(`assets/${file}`)} style={{width:'100%',height:'100%',objectFit:'cover'}}/></div>
+    <div style={{width:430,height:230,overflow:'hidden',border:`2px solid ${light}55`,borderRadius:18,background:theme.colors.surface}}><Img
+      src={staticFile(`assets/${file}`)}
+      style={{
+        width: '100%',
+        height: '100%',
+        objectFit: 'cover',
+        translate: '0px 1px'
+      }}
+    /></div>
     <div style={{marginTop:12,fontFamily:theme.fonts.display,fontSize:50,fontWeight:900,whiteSpace:'nowrap',color:light}}>EVERY <span style={{color:green}}>{keyWord}</span></div>
     <div style={{fontFamily:theme.fonts.body,fontSize:21,letterSpacing:2,color:theme.colors.muted}}>{label}</div>
   </div>;
@@ -55,31 +65,146 @@ const StepCard: React.FC<{file:string; label:string; keyWord:string; x:number; y
 
 export const RuleOneV4: React.FC = () => {
   const f=useCurrentFrame(); const {fps}=useVideoConfig(); const t=f/fps;
-  return <AbsoluteFill><Plain/><RuleBadge number={1}/>
+  return <AbsoluteFill durationInFrames={177}><Plain/><RuleBadge number={1}/>
     {t>=0.64 && t<2.55 && <div style={{position:'absolute',inset:0,overflow:'hidden'}}><Clip file="speaker_rule1.mp4" start={0}/><div style={{position:'absolute',inset:0,background:'linear-gradient(180deg,rgba(0,0,0,.24),transparent 52%,rgba(0,0,0,.3))'}}/></div>}
     {t>=2.55 && <>
-      <div style={{position:'absolute',left:260,top:250,fontFamily:theme.fonts.body,fontSize:31,fontWeight:800,letterSpacing:4,color:theme.colors.muted}}>MAKE A</div>
-      <div style={{position:'absolute',left:260,top:300}}><Title style={{fontSize:85}}>CHARACTER SHEET</Title></div>
-      <StepCard file="v4_hero.png" label="FRONT / SIDE / BACK" keyWord="HERO" x={85} y={400} at={wordStart(2,'every')-cuts.rule1}/>
-      <StepCard file="v4_location.png" label="SAME PLACE, CLEAR REFERENCE" keyWord="LOCATION" x={325} y={685} at={wordStart(2,'every',1)-cuts.rule1}/>
-      <StepCard file="v4_object.png" label="ONE RECOGNIZABLE PROP" keyWord="OBJECT" x={565} y={970} at={wordStart(2,'every',2)-cuts.rule1}/>
+      <StepCard file="v4_hero.png" label="FRONT / SIDE / BACK" keyWord="HERO" x={85} y={450} at={wordStart(2,'every')-cuts.rule1}/>
+      <StepCard file="v4_location.png" label="SAME PLACE, CLEAR REFERENCE" keyWord="LOCATION" x={325} y={825} at={wordStart(2,'every',1)-cuts.rule1}/>
+      <StepCard file="v4_object.png" label="ONE RECOGNIZABLE PROP" keyWord="OBJECT" x={565} y={1200} at={wordStart(2,'every',2)-cuts.rule1}/>
     </>}
   </AbsoluteFill>;
 };
 
 export const RuleTwoV4: React.FC = () => {
   const f=useCurrentFrame(); const {fps}=useVideoConfig(); const t=f/fps;
-  const transferAt=wordStart(3,'last')-cuts.rule2; const move=pos(f,fps,transferAt,0.38);
-  const first = t>=0.15 && t<1.65;
-  const frozen = t>=1.65;
+  const transferAt=wordStart(3,'last')-cuts.rule2; const move=pos(f,fps,transferAt,1.38);
+  const firstSceneTitleHidden = t>.42;
+  const firstSceneHidden = t>.68;
+  const first = t >= 0.69 && t < 2.65;
+  const frozen = t>=2.65;
   const second = t>=transferAt+0.38;
-  return <AbsoluteFill><Plain/><RuleBadge number={2}/>
-    <div style={{position:'absolute',left:305,top:290,width:710}}><Title style={{fontSize:64}}>START FROM THE<br/><span style={{color:green}}>LAST FRAME</span></Title></div>
-    <div style={{position:'absolute',left:65,top:610,width:455,height:505}}><Panel style={{width:'100%',height:'100%'}}>{first && <Sequence from={toFrames(fps,0.15)}><Clip file="continuity_example.mp4"/></Sequence>}{frozen && <Img src={staticFile('assets/continuity_transfer.png')} style={{width:'100%',height:'100%',objectFit:'cover'}}/>}</Panel><div style={{fontFamily:theme.fonts.body,fontSize:28,fontWeight:800,color:light,marginTop:17}}>SHOT A · LAST FRAME</div></div>
-    <div style={{position:'absolute',left:560,top:610,width:455,height:505}}><Panel style={{width:'100%',height:'100%'}}>{second ? <Sequence from={toFrames(fps,transferAt+0.38)}><Clip file="continuity_example.mp4" start={1.5}/></Sequence> : <div style={{height:'100%',display:'grid',placeItems:'center',fontFamily:theme.fonts.body,fontSize:27,color:theme.colors.muted}}>NEXT SHOT</div>}</Panel><div style={{fontFamily:theme.fonts.body,fontSize:28,fontWeight:800,color:light,marginTop:17}}>SHOT B · START FRAME</div></div>
-    {t>=transferAt && t<transferAt+0.39 && <div style={{position:'absolute',left:65+move*495,top:610,width:455,height:505,border:`5px solid ${green}`,borderRadius:30,overflow:'hidden',zIndex:5,boxShadow:`0 0 45px ${green}44`,transform:`scale(${1-move*0.04})`}}><Img src={staticFile('assets/continuity_transfer.png')} style={{width:'100%',height:'100%',objectFit:'cover'}}/></div>}
-    <div style={{position:'absolute',left:76,top:1200,fontFamily:theme.fonts.body,fontSize:24,letterSpacing:2,color:theme.colors.muted}}>CONTINUITY EXAMPLE · SAME SOURCE CLIP</div>
-  </AbsoluteFill>;
+  return (
+    <AbsoluteFill
+      style={{
+        translate: "-5px 0px",
+      }}
+    >
+      <Plain />
+      <RuleBadge number={2} />
+      {firstSceneTitleHidden && (
+        <div style={{ position: "absolute", left: 305, top: 290, width: 710 }}>
+          <Title style={{ fontSize: 64 }}>
+            START FROM THE
+            <br />
+            <span style={{ color: green }}>LAST FRAME</span>
+          </Title>
+        </div>
+      )}
+
+      {firstSceneHidden && (
+        <div
+          style={{
+            position: "absolute",
+            left: 65,
+            top: 610,
+            width: 455,
+            height: 505,
+          }}
+        >
+          <Panel style={{ width: "100%", height: "100%" }}>
+            {first && (
+              <Sequence from={toFrames(fps, 0.15)}>
+                <Clip file="continuity_example.mp4" />
+              </Sequence>
+            )}
+            {frozen && (
+              <Img
+                src={staticFile("assets/continuity_transfer.png")}
+                style={{ width: "100%", height: "100%", objectFit: "cover" }}
+              />
+            )}
+          </Panel>
+
+          <div
+            style={{
+              fontFamily: theme.fonts.body,
+              fontSize: 28,
+              fontWeight: 800,
+              color: light,
+              marginTop: 17,
+            }}
+          >
+            SHOT A – LAST FRAME
+          </div>
+        </div>
+      )}
+      {firstSceneHidden && (
+        <div
+          style={{
+            position: "absolute",
+            left: 560,
+            top: 610,
+            width: 455,
+            height: 505,
+          }}
+        >
+          <Panel style={{ width: "100%", height: "100%" }}>
+            {second ? (
+              <Sequence from={toFrames(fps, transferAt + 0.38)}>
+                <Clip file="continuity_example.mp4" start={1.5} />
+              </Sequence>
+            ) : (
+              <div
+                style={{
+                  height: "100%",
+                  display: "grid",
+                  placeItems: "center",
+                  fontFamily: theme.fonts.body,
+                  fontSize: 27,
+                  color: theme.colors.muted,
+                }}
+              >
+                NEXT SHOT
+              </div>
+            )}
+          </Panel>
+          <div
+            style={{
+              fontFamily: theme.fonts.body,
+              fontSize: 28,
+              fontWeight: 800,
+              color: light,
+              marginTop: 17,
+            }}
+          >
+            SHOT B – START FRAME
+          </div>
+        </div>
+      )}
+      {t >= transferAt && t < transferAt + 0.39 && (
+        <div
+          style={{
+            position: "absolute",
+            left: 65 + move * 495,
+            top: 610,
+            width: 455,
+            height: 505,
+            border: `5px solid ${green}`,
+            borderRadius: 30,
+            overflow: "hidden",
+            zIndex: 5,
+            boxShadow: `0 0 45px ${green}44`,
+            transform: `scale(${1 - move * 0.04})`,
+          }}
+        >
+          <Img
+            src={staticFile("assets/continuity_transfer.png")}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        </div>
+      )}
+    </AbsoluteFill>
+  );
 };
 
 export const RuleThreeV4: React.FC = () => {

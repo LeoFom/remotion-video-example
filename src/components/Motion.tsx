@@ -15,13 +15,19 @@ export const BgMesh: React.FC = () => {
   const frame = useCurrentFrame();
   const offset = Math.sin(frame / 67) * 45;
   return (
-    <AbsoluteFill style={{background: theme.colors.bg, overflow: 'hidden'}}>
-      <AbsoluteFill style={{
-        backgroundImage: `linear-gradient(${theme.colors.hero}08 1px, transparent 1px), linear-gradient(90deg, ${theme.colors.hero}08 1px, transparent 1px)`,
-        backgroundSize: '80px 80px',
-        opacity: 0.38,
-        transform: `translate(${offset * 0.15}px, ${offset * 0.1}px)`,
-      }} />
+    <AbsoluteFill
+      style={{background: theme.colors.bg, overflow: 'hidden'}}
+      hidden
+    >
+      <AbsoluteFill
+        style={{
+          backgroundImage: `linear-gradient(${theme.colors.hero}08 1px, transparent 1px), linear-gradient(90deg, ${theme.colors.hero}08 1px, transparent 1px)`,
+          backgroundSize: '80px 80px',
+          opacity: 0.38,
+          transform: `translate(${offset * 0.15}px, ${offset * 0.1}px)`,
+        }}
+        hidden
+      />
       <div style={{position: 'absolute', left: -450 + offset, top: -370, width: 1100, height: 1100, borderRadius: '50%', background: `radial-gradient(circle, ${theme.colors.hero}18, transparent 66%)`, filter: 'blur(45px)'}} />
       <div style={{position: 'absolute', right: -480 - offset, bottom: -440, width: 1300, height: 1300, borderRadius: '50%', background: `radial-gradient(circle, ${theme.colors.hero}10, transparent 65%)`, filter: 'blur(65px)'}} />
     </AbsoluteFill>
@@ -29,16 +35,23 @@ export const BgMesh: React.FC = () => {
 };
 
 export const Grade: React.FC = () => (
-  <AbsoluteFill style={{pointerEvents: 'none', background: `linear-gradient(180deg, ${theme.colors.bg}35, transparent 28%, transparent 70%, ${theme.colors.bg}60)`, mixBlendMode: 'multiply', opacity: 0.5}} />
+  <AbsoluteFill
+    style={{pointerEvents: 'none', background: `linear-gradient(180deg, ${theme.colors.bg}35, transparent 28%, transparent 70%, ${theme.colors.bg}60)`, mixBlendMode: 'multiply', opacity: 0.5}}
+    hidden
+  />
 );
 
 const grainUrl = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.3'/%3E%3C/svg%3E\")";
 export const GrainAndVignette: React.FC = () => {
   const frame = useCurrentFrame();
   return (
-    <AbsoluteFill style={{pointerEvents: 'none'}}>
-      <AbsoluteFill style={{backgroundImage: grainUrl, backgroundSize: '180px', backgroundPosition: `${(frame * 7) % 180}px ${(frame * 11) % 180}px`, opacity: 0.055, mixBlendMode: 'screen'}} />
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, transparent 53%, rgba(0,0,0,0.28) 100%)'}} />
+    <AbsoluteFill style={{pointerEvents: 'none'}} hidden>
+      <AbsoluteFill
+        style={{backgroundImage: grainUrl, backgroundSize: '180px', backgroundPosition: `${(frame * 7) % 180}px ${(frame * 11) % 180}px`, opacity: 0.055, mixBlendMode: 'screen'}}
+      />
+      <AbsoluteFill
+        style={{background: 'radial-gradient(ellipse at center, transparent 53%, rgba(0,0,0,0.28) 100%)'}}
+      />
     </AbsoluteFill>
   );
 };

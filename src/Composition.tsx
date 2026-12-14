@@ -24,10 +24,18 @@ export const SchoolByLume: React.FC = () => {
   const softHits = [wordStart(2,'every'),wordStart(2,'every',1),wordStart(2,'every',2),wordStart(5,'forty'),wordStart(6,'thirty')];
   const slides=[0.92,1.84,2.76,wordStart(3,'last')];
   return (
-    <AbsoluteFill>
+    <AbsoluteFill
+      style={{
+        translate: '6px 0px'
+      }}
+    >
       <BgMesh />
       {sceneList.map(({start, end, Component}) => (
-        <Sequence key={start} from={toFrames(fps, start)} durationInFrames={toFrames(fps, end) - toFrames(fps, start)}>
+        <Sequence
+          key={start}
+          from={toFrames(fps, start)}
+          durationInFrames={toFrames(fps, end) - toFrames(fps, start)}
+        >
           <Component />
         </Sequence>
       ))}

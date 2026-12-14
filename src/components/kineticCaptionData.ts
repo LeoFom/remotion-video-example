@@ -52,15 +52,15 @@ export const kineticCaptionGroups: KineticGroup[] = [
     {phrase: 1, indices: [0, 1, 2, 3], x: 80, y: 730, size: 68, marks: {2: {size: 78, role: 'italic', entrance: 'wipe'}}},
   ]),
   group('character-sheet-speaker', 6.75, 8.61, [
-    {phrase: 2, indices: [2, 3], x: 260, y: 275, size: 78},
-    {phrase: 2, indices: [4, 5], x: 260, y: 375, size: 81, marks: {4: {size: 91, role: 'key', entrance: 'wipe'}, 5: {size: 91, role: 'key'}}},
+    {phrase: 2, indices: [2, 3], x: 260, y: 155, size: 78},
+    {phrase: 2, indices: [4, 5], x: 260, y: 245, size: 81, marks: {4: {size: 91, role: 'key', entrance: 'wipe'}, 5: {size: 91, role: 'key'}}},
   ]),
-  group('character-sheet-staircase', 8.61, 11.92, [
-    {phrase: 2, indices: [6, 7, 8], x: 80, y: 1320, size: 65, marks: {8: {size: 94, role: 'key', entrance: 'wipe'}}},
-    {phrase: 2, indices: [9, 10], x: 260, y: 1425, size: 66, marks: {10: {size: 89, role: 'italic', entrance: 'wipe'}}},
-    {phrase: 2, indices: [11, 12], x: 420, y: 1530, size: 66, marks: {12: {size: 91, role: 'key', entrance: 'wipe'}}},
+  group('character-sheet-staircase', 8.61, 11.24, [
+    // {phrase: 2, indices: [6, 7, 8], x: 80, y: 1320, size: 65, marks: {8: {size: 94, role: 'key', entrance: 'wipe'}}},
+    // {phrase: 2, indices: [9, 10], x: 260, y: 1425, size: 66, marks: {10: {size: 89, role: 'italic', entrance: 'wipe'}}},
+    // {phrase: 2, indices: [11, 12], x: 420, y: 1530, size: 66, marks: {12: {size: 91, role: 'key', entrance: 'wipe'}}},
   ]),
-  group('rule-two', 12.57, 16.79, [
+  group('rule-two', 12.37, 16.79, [
     {phrase: 3, indices: [2, 3, 4, 5], x: 80, y: 1270, size: 70, marks: {5: {size: 91, role: 'key', entrance: 'wipe'}}},
     {phrase: 3, indices: [6, 7, 8, 9], x: 80, y: 1390, size: 70, marks: {8: {size: 93, role: 'key'}, 9: {size: 93, role: 'key', entrance: 'wipe'}}},
     {phrase: 3, indices: [10, 11, 12, 13], x: 80, y: 1520, size: 67, marks: {13: {size: 71, role: 'italic', entrance: 'wipe'}}},
