@@ -7,7 +7,7 @@
     "dev": "node scripts/hf.mjs preview",
     "preview:background": "node scripts/hf.mjs preview --background",
     "check": "node scripts/hf.mjs check",
-    "render": "node scripts/hf.mjs render -o renders/SchoolByLume_hyperframes.mp4 --fps 30 --workers 2",
+    "render": "node scripts/hf.mjs render -o renders/SchoolByLume_hyperframes.mp4 --fps 30 --workers 2 --frames-cache-dir .transcode-cache",
     "snapshot": "node scripts/hf.mjs snapshot",
     "doctor": "node scripts/hf.mjs doctor --json"
   },

@@ -3,3 +3,4 @@ node_modules/
 .transcode-cache/
 reviews/
 renders/smoke.mp4
+debug.log
